@@ -16,3 +16,4 @@ Manejas un personaje, desde una perspectiva top-down, con los controles WASD. Es
 * Se puede usar varios personajes: Normalmente se puede usar un personaje, pero también está la posibilidad de cambiar de personaje.
 * Los personajes tendrán inventarios, atributos, entre otros.
 * Sin idioma: Las cosas se explicarán con imágenes y animaciones, dentro de lo posible no usar letras. Excepto para el nombre de los ítems.
+* Generación aleatoria controlada del mapa: Los mapas de multiplayer se generarán de forma aleatoria. También se generarán dúngeons aleatorias.
