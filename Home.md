@@ -4,11 +4,11 @@ Project Humanity es un juego top-down shooter rpg y multiplayer.
 
 ![Bosquejo de Project Humanity](https://i.imgur.com/Y1pBn7E.png)
 
-##Forma de jugar
+## Forma de jugar
 
 Manejas un personaje, desde una perspectiva top-down, con los controles WASD. Este personaje puede disparar, hacer combate cuerpo a cuerpo, manejar vehículos, construir, subir de nivel, entre otras cosas.
 
-##Características principales del juego
+## Características principales del juego
 
 * Modo acción: Se podrá disparar y luchar contra enemigos, todos los enemigos tienen atributos.
 * Modo construcción: Se podrá construir distintas cosas. Como edificios, murallas, torretas,  etc.
