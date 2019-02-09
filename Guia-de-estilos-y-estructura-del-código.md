@@ -32,3 +32,12 @@ El proyecto se estructura de forma similar a esta:
 ├── tests
 └── translations
 ```
+
+### Carpetas y archivos
+
+Las carpetas en snake_case y los archivos en CamelCase
+
+### Nodos en el editor
+
+En CamelCase
+![Nodos en CamelCase](https://i.imgur.com/uoPPQHB.png)
