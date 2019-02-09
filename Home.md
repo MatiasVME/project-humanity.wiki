@@ -1,6 +1,6 @@
 Bienvenido a la Wiki del Project Humanity
 
-Project Humanity es un juego top-down shooter rpg y multiplayer.
+Project Humanity es un juego sandbox top-down shooter rpg.
 
 ![Bosquejo de Project Humanity](https://i.imgur.com/Y1pBn7E.png)
 
@@ -17,3 +17,10 @@ Manejas un personaje, desde una perspectiva top-down, con los controles WASD. Es
 * Los personajes tendrán inventarios, atributos, entre otros.
 * Sin idioma: Las cosas se explicarán con imágenes y animaciones, dentro de lo posible no usar letras. Excepto para el nombre de los ítems.
 * Generación aleatoria controlada del mapa: Los mapas de multiplayer se generarán de forma aleatoria. También se generarán dúngeons aleatorias.
+
+## Versión 0.1.0 Alpha
+
+Esta versión contendrá las siguientes características:
+
+* Menú Principal
+  * Créditos
