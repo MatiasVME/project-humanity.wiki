@@ -40,4 +40,5 @@ Las carpetas en snake_case y los archivos en CamelCase
 ### Nodos en el editor
 
 En CamelCase
+
 ![Nodos en CamelCase](https://i.imgur.com/uoPPQHB.png)
