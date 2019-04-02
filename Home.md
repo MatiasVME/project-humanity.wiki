@@ -12,7 +12,7 @@ Manejas un personaje, desde una perspectiva top-down, con los controles WASD. Es
 
 * Modo acción: Se podrá disparar y luchar contra enemigos, todos los enemigos tienen atributos.
 * Modo construcción: Se podrá construir distintas cosas. Como edificios, murallas, torretas,  etc.
-* Multiplayer: Habrán varios modos multiplayer, en un principio se creará el modo “free for all” en un mundo abierto.
+* Multiplayer: Habrán varios modos multiplayer, en un principio se creará el modo “free for all” en un mundo abierto. (En posteriores versiones)
 * Se puede usar varios personajes: Normalmente se puede usar un personaje, pero también está la posibilidad de cambiar de personaje.
 * Los personajes tendrán inventarios, atributos, entre otros.
 * Sin idioma: Las cosas se explicarán con imágenes y animaciones, dentro de lo posible no usar letras. Excepto para el nombre de los ítems.
