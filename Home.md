@@ -17,29 +17,3 @@ Manejas un personaje, desde una perspectiva top-down, con los controles WASD. Es
 * Los personajes tendrán inventarios, atributos, entre otros.
 * Sin idioma: Las cosas se explicarán con imágenes y animaciones, dentro de lo posible no usar letras. Excepto para el nombre de los ítems.
 * Generación aleatoria controlada del mapa: Los mapas de multiplayer se generarán de forma aleatoria. También se generarán dúngeons aleatorias.
-
-## Versión 0.2.0 Alpha
-
-Esta versión contendrá las siguientes características:
-
-* Menú Principal
-  * Créditos
-  * MainMenu
-  * Options
-  * Play
-    * Aventure
-* Movimiento del jugador
-* Ataque del jugador
-* Inventario: Muy limitado
-* Hotabar
-* Barras de vida
-* Cámara
-  * Seleccionar jugador con la camara
-  * Efectos
-* Panel de construcción: Aunque no se podrá construir aún
-* Subirse a un vehículo (Tanque)
-* Modo Aventura Singleplayer
-  * Test level 1: Disparo y movimiento
-  * Test level 2: Vehículos y otro jugador
-  * Test level 3: Enemigos y inventario
-  
